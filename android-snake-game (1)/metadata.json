@@ -1,0 +1,6 @@
+{
+  "name": "Android Snake Game",
+  "description": "A retro-inspired, touch-friendly, highly-compatible Snake Game themed around Android history, working seamlessly on all mobile devices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
